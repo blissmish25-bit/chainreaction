@@ -11,4 +11,6 @@ An important feature of the game is **cell ownership**. Every atom belongs to th
 The explosion mechanism has been implemented using **recursion**, allowing the program to naturally handle consecutive explosions without requiring complex loops or additional data structures. Each explosion is processed independently, and any newly unstable neighboring cell recursively triggers another explosion until the chain reaction is complete.
 
 This project demonstrates the practical application of recursion, two-dimensional arrays, game-state management, event-driven programming, and algorithmic thinking. It serves as both an engaging strategy game and an educational project for understanding recursive algorithms, grid-based simulations, and Java GUI development.
+view of the game 
+<img width="1105" height="1022" alt="image" src="https://github.com/user-attachments/assets/dad5bcb9-78b8-4509-899c-a2c2bd361ef7" />
 

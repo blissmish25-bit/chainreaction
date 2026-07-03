@@ -1,6 +1,6 @@
 # Chain Reaction Game
 
-This project is a Java implementation of the classic **Chain Reaction** strategy game, developed using core Java concepts such as functions, arrays, conditional statements, recursion, and object-oriented programming. The objective of the game is to strategically place atoms on a grid, trigger chain reactions, capture your opponent's cells, and ultimately dominate the entire board.
+For this project you need to download java files.
 
 Each cell on the board has a **critical capacity** determined by its position. Corner cells can hold a maximum of **2 atom** before exploding on the second, edge cells can hold **4 atoms** before exploding on the third, and center cells can hold **7 atoms** before exploding on the fourth. When a cell reaches its critical capacity, it becomes unstable and explodes.
 

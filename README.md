@@ -13,4 +13,6 @@ The explosion mechanism has been implemented using **recursion**, allowing the p
 This project demonstrates the practical application of recursion, two-dimensional arrays, game-state management, event-driven programming, and algorithmic thinking. It serves as both an engaging strategy game and an educational project for understanding recursive algorithms, grid-based simulations, and Java GUI development.
 view of the game 
 <img width="1105" height="1022" alt="image" src="https://github.com/user-attachments/assets/dad5bcb9-78b8-4509-899c-a2c2bd361ef7" />
+holding of the cells
+<img width="1097" height="1017" alt="image" src="https://github.com/user-attachments/assets/51cb18c5-fa37-4977-bfe1-36b6966da9da" />
 

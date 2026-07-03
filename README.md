@@ -2,6 +2,14 @@
 
 For this project you need to download java files.
 
+to run it using terminal 
+- step 1
+- download or clones the files
+- step 2
+- run javac *.java  on your terminal
+- step 3
+- run java ChainReactionGUI 
+
 Each cell on the board has a **critical capacity** determined by its position. Corner cells can hold a maximum of **2 atom** before exploding on the second, edge cells can hold **4 atoms** before exploding on the third, and center cells can hold **7 atoms** before exploding on the fourth. When a cell reaches its critical capacity, it becomes unstable and explodes.
 
 During an explosion, all atoms from the unstable cell are distributed equally to its adjacent neighboring cells . The original cell becomes empty, while each neighboring cell receives one additional atom. If any neighboring cell also reaches its critical capacity after receiving an atom, it explodes as well, creating a cascading **chain reaction**. This recursive process continues automatically until every cell on the board becomes stable.

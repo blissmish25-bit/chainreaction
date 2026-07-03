@@ -16,7 +16,6 @@ During an explosion, all atoms from the unstable cell are distributed equally to
 
 An important feature of the game is **cell ownership**. Every atom belongs to the player who placed it. When an explosion sends atoms into neighboring cells, those cells immediately change ownership to the exploding player, regardless of who owned them previously. This mechanic allows players to capture entire regions of the board through carefully planned chain reactions, making every move both offensive and defensive.
 
-The explosion mechanism has been implemented using **recursion**, allowing the program to naturally handle consecutive explosions without requiring complex loops or additional data structures. Each explosion is processed independently, and any newly unstable neighboring cell recursively triggers another explosion until the chain reaction is complete.
 
 This project demonstrates the practical application of recursion, two-dimensional arrays, game-state management, event-driven programming, and algorithmic thinking. It serves as both an engaging strategy game and an educational project for understanding recursive algorithms, grid-based simulations, and Java GUI development.
 view of the game 
